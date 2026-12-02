@@ -71,6 +71,7 @@ p {
 /* universal navbar */
 
 #navbar {
+  /* I don't know why but the sticky for the 2010 and 2020 pages doesn't work anymore (it did before), I tried to find the problem but couldn't */
   position: sticky;
   top: 0;
   margin-top: -1vw;
@@ -160,6 +161,15 @@ nav ul li a p:hover {
   height: 12vw;
 }
 
+#home {
+  position: absolute;
+  width: 100vw;
+  margin: min(calc(-63vw + (var(--scroll-progress)*50vw)), -41vw) auto 0 auto;
+  text-align: center;
+  font-size: 6vw;
+  height: 12vw;
+}
+
 .title h1 {
   color: rgb(113, 151, 255);
   mix-blend-mode: difference;
@@ -175,7 +185,7 @@ nav ul li a p:hover {
 
 /* Home Page Video */
 
-div iframe {
+div video {
   height: 63.3333vw;
   width: 95vw;
   margin: 2.5vw 2.5vw 2.5vw 2.5vw;
@@ -466,15 +476,6 @@ div iframe {
 .Images-2000-3:hover p {
   opacity: 1;
   transition: .5s ease;
-}
-
-
-/* I found how to do this here: https://www.w3schools.com/cssref/atrule_media.php */
-
-@media only screen and (width: 3840px) {
-  html {
-    background-color: lightblue;
-  }
 }
 
 
